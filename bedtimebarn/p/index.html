@@ -18,6 +18,22 @@
   </head>
   <body>
     <div id="splash" aria-hidden="true"><b>Bedtime <span>Barn</span></b></div>
-    <div id="root"></div>
-  </body>
+    <div id="root"></div>
+
+  <div id="bb-app" style="display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:#fff;border-radius:22px;box-shadow:0 10px 30px rgba(40,20,80,.25);padding:12px 14px;align-items:center;gap:12px;font:600 15px system-ui,sans-serif;color:#3b2a5a">
+  <img src="/bedtimebarn/favicon.svg" width="40" height="40" alt="" style="border-radius:10px" />
+  <span style="flex:1">Play it in the Bedtime Barn app</span>
+  <a id="bb-open" href="#" style="background:#ffc93c;color:#5a3a00;text-decoration:none;padding:10px 16px;border-radius:999px;font-weight:800">Open</a>
+  <a href="#" onclick="this.parentNode.style.display='none';return false" style="color:#998fb0;text-decoration:none;font-size:20px;padding:0 4px">×</a>
+</div>
+<script>
+(function () {
+  if (!/Android/i.test(navigator.userAgent) || location.search.indexOf('c=') < 0) return;
+  var play = 'https://play.google.com/store/apps/details?id=com.vimora.bedtimebarn';
+  var link = 'intent://farm' + location.search + '#Intent;scheme=bedtimebarn;package=com.vimora.bedtimebarn;S.browser_fallback_url=' + encodeURIComponent(play) + ';end';
+  document.getElementById('bb-open').href = link;
+  document.getElementById('bb-app').style.display = 'flex';
+})();
+</script>
+</body>
 </html>
