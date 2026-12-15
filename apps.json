@@ -1,0 +1,86 @@
+{
+ "studio": "Vimora Studio",
+ "updated": "2026-12-15",
+ "apps": [
+  {
+   "id": "untangleart",
+   "package": "com.vimora.untangleart",
+   "name": "Untangle Art",
+   "tagline": "Arrow puzzles that turn into beautiful pictures",
+   "kind": "puzzle",
+   "live": true,
+   "icon": "https://apps.manojnanjundaswamy.com/assets/icons/untangleart.png",
+   "order": 0
+  },
+  {
+   "id": "mahjong",
+   "package": "com.vimora.mahjong",
+   "name": "Mahjong",
+   "tagline": "Big tiles, calm play, every deal can be won",
+   "kind": "classic",
+   "live": true,
+   "icon": "https://apps.manojnanjundaswamy.com/assets/icons/mahjong.png",
+   "order": 1
+  },
+  {
+   "id": "solitaire",
+   "package": "com.vimora.solitaire",
+   "name": "Solitaire",
+   "tagline": "Classic Klondike with big cards and winnable deals",
+   "kind": "classic",
+   "live": true,
+   "icon": "https://apps.manojnanjundaswamy.com/assets/icons/solitaire.png",
+   "order": 2
+  },
+  {
+   "id": "sudoku",
+   "package": "com.vimora.sudoku",
+   "name": "Sudoku",
+   "tagline": "Large print sudoku with hints that explain",
+   "kind": "classic",
+   "live": true,
+   "icon": "https://apps.manojnanjundaswamy.com/assets/icons/sudoku.png",
+   "order": 3
+  },
+  {
+   "id": "wordsearch",
+   "package": "com.vimora.wordsearch",
+   "name": "Word Search",
+   "tagline": "Large print word search, 56 friendly themes",
+   "kind": "classic",
+   "live": true,
+   "icon": "https://apps.manojnanjundaswamy.com/assets/icons/wordsearch.png",
+   "order": 4
+  },
+  {
+   "id": "armytowers",
+   "package": "com.vimora.armytowers",
+   "name": "Army Towers",
+   "tagline": "Command your army and capture every tower",
+   "kind": "strategy",
+   "live": true,
+   "icon": "https://apps.manojnanjundaswamy.com/assets/icons/armytowers.png",
+   "order": 5
+  },
+  {
+   "id": "bedtimebarn",
+   "package": "com.vimora.bedtimebarn",
+   "name": "Bedtime Barn",
+   "tagline": "A cosy farm puzzle to wind down at night",
+   "kind": "puzzle",
+   "live": false,
+   "icon": "https://apps.manojnanjundaswamy.com/assets/icons/bedtimebarn.png",
+   "order": 6
+  },
+  {
+   "id": "vimoravoice",
+   "package": "com.vimora.voice",
+   "name": "Vimora Voice",
+   "tagline": "Speak your thoughts, get tidy to-dos and notes",
+   "kind": "app",
+   "live": false,
+   "icon": "https://apps.manojnanjundaswamy.com/assets/icons/vimoravoice.png",
+   "order": 7
+  }
+ ]
+}
