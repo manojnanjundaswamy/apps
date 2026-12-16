@@ -74,9 +74,15 @@ APPS = {
     "sudoku": ("Sudoku Large Print - Easy", "Sudoku"),
     "wordsearch": ("Word Search: Large Print Easy", "Word Search"),
     "armytowers": ("Army Towers: Real War Strategy", "Army Towers"),
+    "sandjam": ("Sand Jam: Color Sort Puzzle", "Sand Jam"),
 }
 for slug, (full, short) in APPS.items():
     body = ARMY if slug == "armytowers" else f"\n  <h2>The short version</h2>\n  <ul class=\"list\">\n{CLASSIC_SHORT}\n  </ul>\n{DEVICE}{ADS}{REST}"
+    if slug == "sandjam":
+        body = (body.replace("<p>The app offers one optional purchase that removes the ads.", "<p>The app offers optional purchases: one that removes the full-screen ads, and packs of in-game coins.")
+                .replace("optional rewarded videos you choose to watch for extra hints", "optional rewarded videos you choose to watch for coins, extra road spaces or extra boosters")
+                .replace("You can remove ads with a one-time purchase.", "You can remove the full-screen ads with a one-time purchase.")
+                .replace("games in progress, levels, daily puzzles, records, trophies and settings (such as text size and appearance)", "level progress, coins, boosters, your gallery of finished paintings and settings"))
     html = f"""<!doctype html>
 <html lang="en">
 <head>
