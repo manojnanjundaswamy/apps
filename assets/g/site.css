@@ -53,3 +53,4 @@ section>h2,.shelf h2,.plain h2{font-size:clamp(38px,5vw,72px);font-weight:750;pa
 }
 @media(max-width:480px){.bar nav{gap:16px}.bar nav a{font-size:16px}.home span{display:none}.do .btn{width:100%;justify-content:center}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.pick small{display:block;font-weight:500;font-size:15px;color:var(--soft)}
