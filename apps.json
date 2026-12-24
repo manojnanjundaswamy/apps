@@ -1,6 +1,6 @@
 {
  "studio": "Vimora Studio",
- "updated": "2026-12-15",
+ "updated": "2026-12-24",
  "apps": [
   {
    "id": "untangleart",
@@ -18,7 +18,7 @@
    "name": "Mahjong",
    "tagline": "Big tiles, calm play, every deal can be won",
    "kind": "classic",
-   "live": true,
+   "live": false,
    "icon": "https://apps.manojnanjundaswamy.com/assets/icons/mahjong.png",
    "order": 1
   },
@@ -28,7 +28,7 @@
    "name": "Solitaire",
    "tagline": "Classic Klondike with big cards and winnable deals",
    "kind": "classic",
-   "live": true,
+   "live": false,
    "icon": "https://apps.manojnanjundaswamy.com/assets/icons/solitaire.png",
    "order": 2
   },
@@ -38,7 +38,7 @@
    "name": "Sudoku",
    "tagline": "Large print sudoku with hints that explain",
    "kind": "classic",
-   "live": true,
+   "live": false,
    "icon": "https://apps.manojnanjundaswamy.com/assets/icons/sudoku.png",
    "order": 3
   },
@@ -48,7 +48,7 @@
    "name": "Word Search",
    "tagline": "Large print word search, 56 friendly themes",
    "kind": "classic",
-   "live": true,
+   "live": false,
    "icon": "https://apps.manojnanjundaswamy.com/assets/icons/wordsearch.png",
    "order": 4
   },
@@ -58,7 +58,7 @@
    "name": "Army Towers",
    "tagline": "Command your army and capture every tower",
    "kind": "strategy",
-   "live": true,
+   "live": false,
    "icon": "https://apps.manojnanjundaswamy.com/assets/icons/armytowers.png",
    "order": 5
   },
