@@ -65,3 +65,4 @@ section>h2,.shelf h2,.plain h2{font-size:clamp(38px,5vw,72px);font-weight:750;pa
 .oath{list-style:none;margin:0;padding:0 var(--pad)}.oath li{font:600 clamp(24px,3vw,42px)/1.15 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;padding:18px 0;border-top:1px solid var(--hair)}
 @media(max-width:860px){.foot .cols{grid-template-columns:1fr 1fr}.made article{grid-template-columns:1fr}.made article:nth-child(even) img{order:0}.made img{height:320px}}
 @media(max-width:560px){.bar{flex-wrap:wrap;gap:0 16px;padding-block:14px 6px}.home span{display:block!important}.bar nav{width:100%;justify-content:space-between;gap:10px}.bar nav a{font-size:16px}.bar nav .me{padding-left:12px}}
+.bar nav a{white-space:nowrap}@media(max-width:560px){.bar nav .me span{display:none}}@media(max-width:860px){.hero br.wide{display:none}}

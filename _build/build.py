@@ -91,7 +91,7 @@ def page(path,title,desc,body,ld,image,cls='',ground='#FFFFFF',tab=''):
 </head>
 <body class="{cls}">
 <a class="skip" href="#main">Skip to the content</a>
-<header class="bar"><a class="home" href="/" aria-label="Vimora Studio, home">{MARK}<span>Vimora</span></a><nav aria-label="Main">{nav}<a class="me" href="{ME}">Manoj’s site</a></nav></header>
+<header class="bar"><a class="home" href="/" aria-label="Vimora Studio, home">{MARK}<span>Vimora</span></a><nav aria-label="Main">{nav}<a class="me" href="{ME}">Manoj<span>’s site</span></a></nav></header>
 <main id="main">
 {body}
 </main>
@@ -119,7 +119,7 @@ def scene(p,i):
 def tiles(L): return '<div class="four">'+''.join(f"""<a class="tile" style="--g:{p['ground']};--i:{p['ink']}" href="{p.get('url') or '/'+p['id']+'/'}">{img(p['art'](),'')}<b>{p['name']}</b><span>{p['line']}</span></a>""" for p in L)+'</div>'
 games=[BY[k] for k in ['untangleart','bedtimebarn','sandjam','armytowers']];classics=[p for p in P if p.get('classic')];apps=[BY['getoffmyphone'],BY['vimoramoney'],BY['vimoravoice']]
 LION=pic('lion',S+'03-reveal.png',900,(.20,.385,.82,.705))
-home=f'''<section class="hero"><div class="intro"><h1>Small things, made with&nbsp;care.</h1><p>Puzzles to unwind with and apps that listen. Made by one person, tested by kind strangers, with no tricks to keep you hooked.</p><p class="try">Go on, tap an arrow.</p></div>
+home=f'''<section class="hero"><div class="intro"><h1>Small things, <br>made with <br class="wide">care.</h1><p>Puzzles to unwind with and apps that listen. Made by one person, tested by kind strangers, with no tricks to keep you hooked.</p><p class="try">Go on, tap an arrow.</p></div>
 <div class="toy" id="toy" data-lion="{LION[0]}"><canvas width="720" height="720" aria-label="A small arrow puzzle. Tap the arrows whose way is free until a picture shows." role="img"></canvas><p class="done" hidden><b>A lion. Well done.</b> <a class="btn" href="{PLAY('com.vimora.untangleart','toy')}">More in Untangle Art</a> <button class="again" type="button">Play again</button></p></div></section>
 <section class="first"><h2>Start here</h2>{scene(BY['untangleart'],0)}{scene(BY['getoffmyphone'],1)}{scene(BY['vimoramoney'],0)}</section>
 <section class="shelf" aria-labelledby="gm"><div class="shelf-head"><h2 id="gm">Games</h2><p>Puzzles for the evening, and one small war.</p></div>{tiles(games[1:]+classics[:1])}<p class="all"><a class="btn" href="/games/">All {len(games)+len(classics)} games</a></p></section>
