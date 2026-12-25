@@ -1,6 +1,6 @@
 {
  "studio": "Vimora Studio",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "apps": [
   {
    "id": "untangleart",
@@ -68,7 +68,7 @@
    "name": "Bedtime Barn",
    "tagline": "A cosy farm puzzle to wind down at night",
    "kind": "puzzle",
-   "live": false,
+   "live": true,
    "icon": "https://apps.manojnanjundaswamy.com/assets/icons/bedtimebarn.png",
    "order": 6
   },
@@ -78,7 +78,7 @@
    "name": "Vimora Voice",
    "tagline": "Speak your thoughts, get tidy to-dos and notes",
    "kind": "app",
-   "live": false,
+   "live": true,
    "icon": "https://apps.manojnanjundaswamy.com/assets/icons/vimoravoice.png",
    "order": 7
   }
