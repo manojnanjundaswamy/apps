@@ -3,6 +3,7 @@ import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAIL = '<a href="mailto:support@manojnanjundaswamy.com">support@manojnanjundaswamy.com</a>'
 DATE = "15 December 2026"
+DATES = {"armytowers": "26 December 2026"}
 ADS = f"""
   <h2>Advertising (Google AdMob)</h2>
   <p>The app is free and supported by a small number of ads: a full-screen ad now and then between games (never in your first games) and optional rewarded videos you choose to watch for extra hints. Ads are provided by Google AdMob and play with the sound off. To serve, personalise, limit and measure ads and to prevent fraud, Google's Mobile Ads SDK may collect and process:</p>
@@ -54,20 +55,20 @@ REST = f"""
   <h2>Contact</h2>
   <p>Vimora Studio<br>{MAIL}</p>
 """
-ARMY = f"""
+ARMY = (f"""
   <h2>The short version</h2>
   <ul class="list">
     <li>You don't need an account. We never ask for your name, email, contacts or photos, and the app does not use GPS or precise location.</li>
-    <li>The current version of the app works fully offline: it does not connect to the internet, show ads, or use analytics.</li>
-    <li>Your campaign progress, coins, stars and settings are stored on your device only.</li>
+    <li>Your campaign progress, coins, stars and settings are stored on your device only. The game itself works offline.</li>
+    <li>We do not use analytics or tracking of our own.</li>
+    <li>The app shows a few ads through Google AdMob. Google may use your device's advertising ID and similar data to show and measure ads, as described below. You can remove the full-screen ads with a one-time purchase.</li>
   </ul>
 
   <h2>Information stored on your device</h2>
   <p>The app saves your campaign progress, coins, stars, upgrades and settings in the app's local storage on your device. This is not sent to us.</p>
-
-  <h2>Future versions</h2>
-  <p>If a later version adds ads, optional purchases or online features, we will update this policy before that version is released and describe exactly what data those services use.</p>
-""" + REST.replace("<p>If you use the Share button, the app passes a short message to the app you choose. We do not sell", "<p>We do not sell").replace(" Data held by Google for advertising is retained according to Google's policies.", "").replace("Data sent by the Google services in the app is encrypted in transit. We", "The app does not send data over the internet. We").replace("most requests are best handled through your device's ad settings or by clearing the app's data", "most requests are handled by clearing the app's data")
+""" + ADS + REST).replace("a full-screen ad now and then between games (never in your first games) and optional rewarded videos you choose to watch for extra hints", "a full-screen ad now and then after a battle you won (never in your first levels and never during a battle) and optional rewarded videos you choose to watch for coins"
+).replace("one optional purchase that removes the ads.", "optional purchases: one that removes the full-screen ads, a starter pack, and packs of in-game coins."
+).replace("If you use the Share button, the app passes a short message to the app you choose. ", "")
 APPS = {
     "mahjong": ("Mahjong for Seniors: Big Tiles", "Mahjong"),
     "solitaire": ("Klondike Solitaire for Seniors", "Solitaire"),
@@ -100,7 +101,7 @@ for slug, (full, short) in APPS.items():
 
 <main class="wrap doc">
   <h1>Privacy Policy</h1>
-  <p class="meta">{full} · Effective {DATE}</p>
+  <p class="meta">{full} · Effective {DATES.get(slug, DATE)}</p>
 
   <p>This policy explains what information the {full} app ("the app") uses, why, and the choices you have. The app is made by Vimora Studio ("we", "us"), an independent developer. Contact: {MAIL}.</p>
 {body}</main>
