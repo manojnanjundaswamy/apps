@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arrow Puzzle Game Online, Free to Play: Untangle Art</title>
+<meta name="description" content="Play a free arrow puzzle game online, without downloading. Send each arrow out in the right order and a hidden picture appears. 12 levels, no ads, no sign-up.">
+<link rel="canonical" href="https://apps.manojnanjundaswamy.com/untangleart/play/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vimora Studio">
+<meta property="og:title" content="Untangle Art: play the arrow puzzle in your browser">
+<meta property="og:description" content="Send the arrows out in the right order and a hidden picture appears. Free, no download, no sign-up.">
+<meta property="og:url" content="https://apps.manojnanjundaswamy.com/untangleart/play/">
+<meta property="og:image" content="https://apps.manojnanjundaswamy.com/untangleart/play/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A lion: the left half is the finished picture, the right half is still a tangle of arrows">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" sizes="32x32" href="icon-32.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>@font-face { font-family: "Bricolage Grotesque"; src: url("bricolage.woff2") format("woff2"); font-weight: 200 800; font-display: swap; } @font-face { font-family: "Instrument Sans"; src: url("instrument.woff2") format("woff2"); font-weight: 400 700; font-display: swap; } :root { --ink: #16213a; --soft: #56607a; --line: #e3e7ef; --coral: #ff6f59; --bar: 60px; --peek: 46px; --text: system-ui, sans-serif; --head: system-ui, sans-serif; } .ready { --text: "Instrument Sans", system-ui, sans-serif; --head: "Bricolage Grotesque", system-ui, sans-serif; } * { box-sizing: border-box; } html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; } @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } } body { margin: 0; background: #fff; color: var(--ink); font: 400 18px/1.6 var(--text); } a { color: inherit; text-underline-offset: 3px; } :focus-visible { outline: 3px solid #2f5bd3; outline-offset: 3px; border-radius: 4px; } .skip { position: absolute; left: -999px; } .skip:focus { left: 16px; top: 12px; z-index: 5; background: #fff; padding: 6px 12px; } .bar { height: var(--bar); padding: 0 clamp(14px, 5vw, 72px); display: flex; align-items: center; gap: 12px; border-bottom: 1px solid var(--line); } .bar a { text-decoration: none; } .home { display: flex; padding: 8px 0; } .home svg { width: 30px; height: 26px; } .name { font: 750 21px/1 var(--head); letter-spacing: -.02em; padding: 12px 0; white-space: nowrap; } .app { margin-left: auto; border: 1px solid var(--ink); border-radius: 10px; padding: 0 14px; min-height: 44px; display: flex; align-items: center; font-size: 14px; font-weight: 600; line-height: 1.25; } .stage { height: calc(100vh - var(--bar) - var(--peek)); height: calc(100svh - var(--bar) - var(--peek)); min-height: 270px; } .stage iframe { display: block; width: 100%; height: 100%; border: 0; } .more { height: var(--peek); border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 15px; font-weight: 600; text-decoration: none; } .more svg { width: 14px; height: 14px; } main { max-width: 1120px; margin: 0 auto; padding: clamp(40px, 7vw, 88px) clamp(20px, 5vw, 48px) 40px; } h1, h2 { font-family: var(--head); letter-spacing: -.03em; margin: 0; text-wrap: balance; } h1 { font-weight: 800; font-size: clamp(38px, 5vw, 58px); line-height: 1.02; } h2 { font-weight: 750; font-size: clamp(29px, 3.6vw, 42px); line-height: 1.08; } p { margin: 0; max-width: 62ch; } .about { display: grid; gap: 28px; } .about h1 + p { margin-top: 24px; } .about p + p { margin-top: 1em; } .about img { width: min(100%, 440px); height: auto; justify-self: center; } html:not(.ready) .about img { display: none; } @media (scripting: none) { html:not(.ready) .about img { display: block; } } section { border-top: 1px solid var(--line); margin-top: clamp(44px, 6vw, 76px); padding-top: clamp(30px, 4vw, 48px); display: grid; gap: 22px; } ol { margin: 0; padding: 0; list-style: none; counter-reset: s; max-width: 640px; } ol li { counter-increment: s; padding: 0 0 18px 46px; position: relative; } ol li::before { content: counter(s); position: absolute; left: 0; top: 1px; font: 750 26px/1 var(--head); color: var(--coral); } .hands { border-top: 1px solid var(--line); padding-top: 16px; max-width: 640px; } .hands + .hands { margin-top: 16px; } dl { margin: 0; max-width: 640px; } dt { font-weight: 600; font-size: 19px; } dd { margin: 6px 0 26px; color: var(--soft); } .end p { font-size: 20px; } .play { display: inline-flex; align-items: center; min-height: 54px; margin-top: 18px; padding: 0 26px; border-radius: 14px; background: var(--ink); color: #fff; font-weight: 600; text-decoration: none; } footer { border-top: 1px solid var(--line); padding: 24px clamp(20px, 5vw, 72px) 36px; display: flex; flex-wrap: wrap; gap: 8px 26px; font-size: 15px; color: var(--soft); } footer a { padding: 6px 0; } footer span { margin-left: auto; padding: 6px 0; } @media (min-width: 800px) { .about { grid-template-columns: 1.25fr 1fr; gap: 56px; align-items: center; } section { grid-template-columns: 1fr 1.7fr; gap: 56px; } } @media (max-height: 500px) and (orientation: landscape) { :root { --bar: 46px; --peek: 0px; } .more { display: none; } .app { min-height: 36px; padding: 0 12px; } } @media (max-width: 560px) { .app { font-size: 13px; padding: 0 11px; max-width: 146px; } } @media (max-width: 350px) { .home { display: none; } }</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://apps.manojnanjundaswamy.com/#studio","name":"Vimora Studio","url":"https://apps.manojnanjundaswamy.com/"},{"@type":["VideoGame","WebApplication"],"@id":"https://apps.manojnanjundaswamy.com/untangleart/play/#game","name":"Untangle Art","alternateName":"Untangle Art: Arrow Puzzle","url":"https://apps.manojnanjundaswamy.com/untangleart/play/","description":"Play a free arrow puzzle game online, without downloading. Send each arrow out in the right order and a hidden picture appears. 12 levels, no ads, no sign-up.","image":"https://apps.manojnanjundaswamy.com/untangleart/play/share.jpg","genre":"Puzzle","inLanguage":"en","playMode":"https://schema.org/SinglePlayer","gamePlatform":"Web browser","operatingSystem":"Any","browserRequirements":"Requires JavaScript","applicationCategory":"GameApplication","isAccessibleForFree":true,"author":{"@id":"https://apps.manojnanjundaswamy.com/#studio"},"publisher":{"@id":"https://apps.manojnanjundaswamy.com/#studio"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"FAQPage","@id":"https://apps.manojnanjundaswamy.com/untangleart/play/#questions","mainEntity":[{"@type":"Question","name":"Is it free, and do I have to download anything?","acceptedAnswer":{"@type":"Answer","text":"It is free, and there is nothing to download. The game runs on this page, without ads and without an account."}},{"@type":"Question","name":"Does it work on a phone, a tablet and a computer?","acceptedAnswer":{"@type":"Answer","text":"Yes. Open this page in the browser you already use. The board fits itself to your screen, upright or on its side."}},{"@type":"Question","name":"Will it remember where I was?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your pictures and the board you are on are kept in this browser, on this device. They go if you clear the browser’s data, and a private window forgets them when you close it."}},{"@type":"Question","name":"What can I do when I’m stuck?","acceptedAnswer":{"@type":"Answer","text":"Start at the edge: an arrow that points straight out of the picture can always go. If you still don’t see it, tap Hint and an arrow that can leave lights up. You can also skip a level and come back to it from the gallery."}},{"@type":"Question","name":"How is the app different?","acceptedAnswer":{"@type":"Answer","text":"It has many more pictures, from a snail to a dragon, a new puzzle every day, and it plays offline. It is free on Google Play for Android phones and tablets. It shows ads between some levels, but never during a puzzle and not in your first levels. There is no iPhone app yet."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Games","item":"https://apps.manojnanjundaswamy.com/games/"},{"@type":"ListItem","position":2,"name":"Untangle Art","item":"https://apps.manojnanjundaswamy.com/untangleart/"},{"@type":"ListItem","position":3,"name":"Play online","item":"https://apps.manojnanjundaswamy.com/untangleart/play/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#about">Skip the game and read about it</a>
+<header class="bar">
+<a class="home" href="../../" aria-label="Vimora Studio, home"><svg viewBox="0 0 64 56" aria-hidden="true"><path d="M2 6h17l13 27 8-16h17L39 50a8 8 0 0 1-14 0Z" fill="currentColor"/><path d="M36 6h26l-6 14H43Z" fill="#FF6F59"/></svg></a>
+<a class="name" href="../">Untangle Art</a>
+<a class="app" href="https://play.google.com/store/apps/details?id=com.vimora.untangleart&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dplay_page" target="_blank" rel="noopener">Many more pictures in the free app</a>
+</header>
+<div class="stage"><iframe srcdoc="<!doctype html><html lang=&quot;en&quot;><head><meta charset=&quot;UTF-8&quot; /><meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1, viewport-fit=cover&quot; /><title>Untangle Art, the game</title><meta name=&quot;robots&quot; content=&quot;noindex&quot; /><style>body{background:#fff}#boot{background:#fff;place-items:center;display:grid;position:fixed;top:0;bottom:0;left:0;right:0}#boot i{background:#16213a1f;border-radius:4px;width:132px;height:4px;overflow:hidden}#boot i:after{content:&quot;&quot;;background:#2f5bd3;border-radius:4px;width:40%;height:100%;animation:1s ease-in-out infinite alternate boot;display:block}@keyframes boot{to{transform:translate(150%)}}@media (prefers-color-scheme:dark){body,#boot{background:#0f1834}#boot i{background:#ffffff24}#boot i:after{background:#7fe3c4}}</style><script type=&quot;module&quot; crossorigin src=&quot;game/assets/index-CDfqn4R5.js&quot;></script><link rel=&quot;stylesheet&quot; crossorigin href=&quot;game/assets/index-DHHOfC6U.css&quot;></head><body data-state=&quot;playing&quot;><div id=&quot;root&quot;></div><div id=&quot;boot&quot;><i></i></div></body></html>" title="Untangle Art, the game" allow="autoplay" onload="document.documentElement.classList.add('ready')"></iframe></div>
+<a class="more" href="#about">How to play, and good questions <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 5l5 5 5-5" fill="none" stroke="#FF6F59" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+
+<main id="about">
+<noscript><p>The game needs JavaScript. Turn it on for this page and level 1 opens by itself.</p></noscript>
+<div class="about">
+<div>
+<h1>An arrow puzzle game with a picture inside</h1>
+<p>Untangle Art is a free arrow puzzle game you can play online, right here. Each board is a tangle of arrows in the shape of a picture. Send the arrows out one at a time, in the right order. When the last one leaves, the board turns over and you see what you untangled.</p>
+<p>This page has twelve levels. The first two are a heart and a star, to learn on. The last one is made of 148 arrows, and it will keep you busy. There is no clock, nothing to download and no account to make.</p>
+</div>
+<img src="lion.webp" width="930" height="948" alt="A lion. The left half is the finished picture, the right half is still a tangle of arrows." loading="lazy" decoding="async" fetchpriority="low">
+</div>
+
+<section>
+<h2>How to play</h2>
+<div>
+<ol>
+<li>Look at where an arrow points. That is the way it will leave.</li>
+<li>Tap it, or click it. If nothing is in front of it, it slides off the board.</li>
+<li>If another arrow is in the way, it can’t leave yet, and the try costs you a heart. You have three hearts for each board. Clear the way first.</li>
+<li>Send out every arrow, and the picture is yours. It stays in your gallery.</li>
+</ol>
+<p class="hands"><b>By touch:</b> pinch to zoom, and drag to look around. On small arrows, hold your finger down and a magnifier helps you aim.</p>
+<p class="hands"><b>By mouse or keyboard:</b> click an arrow to send it out. Hold Ctrl and scroll to zoom. After a click on the board, the arrow keys move from arrow to arrow, Enter sends one out, and H gives you a hint.</p>
+</div>
+</section>
+
+<section>
+<h2>Good questions</h2>
+<dl>
+<dt>Is it free, and do I have to download anything?</dt>
+<dd>It is free, and there is nothing to download. The game runs on this page, without ads and without an account.</dd>
+<dt>Does it work on a phone, a tablet and a computer?</dt>
+<dd>Yes. Open this page in the browser you already use. The board fits itself to your screen, upright or on its side.</dd>
+<dt>Will it remember where I was?</dt>
+<dd>Yes. Your pictures and the board you are on are kept in this browser, on this device. They go if you clear the browser’s data, and a private window forgets them when you close it.</dd>
+<dt>What can I do when I’m stuck?</dt>
+<dd>Start at the edge: an arrow that points straight out of the picture can always go. If you still don’t see it, tap Hint and an arrow that can leave lights up. You can also skip a level and come back to it from the gallery.</dd>
+<dt>How is the app different?</dt>
+<dd>It has many more pictures, from a snail to a dragon, a new puzzle every day, and it plays offline. It is free on Google Play for Android phones and tablets. It shows ads between some levels, but never during a puzzle and not in your first levels. There is no iPhone app yet.</dd>
+</dl>
+</section>
+
+<section class="end">
+<h2>Like it?</h2>
+<div>
+<p>Many more pictures in the free app, for Android phones and tablets.</p>
+<a class="play" href="https://play.google.com/store/apps/details?id=com.vimora.untangleart&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dplay_page" target="_blank" rel="noopener">Get it on Google Play</a>
+</div>
+</section>
+</main>
+<footer>
+<a href="../">About Untangle Art</a>
+<a href="../../games/">More games</a>
+<a href="../privacy/">Privacy</a>
+<a href="mailto:support@manojnanjundaswamy.com?subject=Untangle%20Art">Write to me</a>
+<span>© 2026 Vimora Studio</span>
+</footer>
+</body>
+</html>
